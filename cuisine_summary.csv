@@ -1,0 +1,50 @@
+cuisine,restaurant_count,avg_rating
+American,227,3.98
+Andhra,479,3.53
+Arabian,251,3.59
+Asian,208,4.09
+BBQ,156,3.99
+Bakery,720,3.62
+Bengali,142,3.55
+Beverages,1131,3.73
+Biryani,1752,3.51
+Burger,409,3.74
+Cafe,764,3.8
+Charcoal Chicken,35,3.5
+Chettinad,43,3.55
+Chinese,3589,3.54
+Continental,961,3.89
+Desserts,1274,3.79
+European,110,4.16
+Fast Food,2121,3.56
+Finger Food,182,3.93
+Healthy Food,190,3.81
+Hyderabadi,94,3.46
+Ice Cream,471,3.78
+Italian,552,3.88
+Japanese,46,4.22
+Juices,308,3.59
+Kebab,254,3.58
+Kerala,315,3.57
+Maharashtrian,36,3.73
+Mangalorean,124,3.71
+Mediterranean,89,4.2
+Mexican,109,3.93
+Mithai,272,3.6
+Momos,275,3.71
+Mughlai,368,3.67
+North Indian,5036,3.57
+Oriya,34,3.54
+Pizza,439,3.74
+Rajasthani,36,3.87
+Rolls,391,3.49
+Salad,203,3.92
+Sandwich,216,3.75
+Seafood,371,3.73
+South Indian,2380,3.57
+Steak,79,4.05
+Street Food,741,3.59
+Tea,94,3.67
+Thai,202,3.85
+Tibetan,64,3.59
+Vietnamese,32,3.96
