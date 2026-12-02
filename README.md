@@ -13,7 +13,6 @@ Power BI dashboard analysing 12.4K Bangalore restaurants.
 Power BI, DAX, Power Query
 
 ## Files
-## Files
 - `Bangalore restaurant market report.pbix`: Power BI dashboard file
 - `zomato_clean.csv`: cleaned dataset
 - `area_summary.csv`, `cuisine_summary.csv`, `price_summary.csv`: summary tables used in the dashboard
